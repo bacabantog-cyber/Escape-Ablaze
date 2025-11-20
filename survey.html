@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Survey - Escape Ablaze</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Anton&display=swap" rel="stylesheet">
+
+  <style>
+    .survey-section {
+      min-height: 100vh;
+      padding-top: 140px; /* leave space for fixed navbar */
+      padding-bottom: 80px;
+      text-align: center;
+      width: 100%;
+      box-sizing: border-box;
+      color: white;
+      text-shadow: 2px 2px 5px black;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .survey-inner {
+      width: 90%;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .survey-title {
+      font-family: 'Luckiest Guy', cursive;
+      font-size: 48px;
+      letter-spacing: 3px;
+      margin-bottom: 18px;
+      color: #fff;
+    }
+
+    .survey-subtext {
+      width: 80%;
+      max-width: 860px;
+      margin: 8px auto 28px;
+      font-weight: bold;
+      font-size: 18px;
+      line-height: 1.9;
+      text-align: center;
+    }
+
+    /* SURVEY CARD (clickable) */
+    .survey-card {
+      display: inline-block;
+      width: 340px;
+      padding: 28px 20px;
+      margin: 18px auto 30px;
+      background: rgba(0,0,0,0.35);
+      border: 3px solid #ff4d4d;
+      border-radius: 18px;
+      color: #ffffff;
+      font-size: 18px;
+      font-weight: 800;
+      text-decoration: none;
+      line-height: 1.5;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+      transition: transform 0.18s ease, background 0.18s ease;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+
+    .survey-card .card-inner {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .survey-card:hover {
+      transform: translateY(-6px) scale(1.02);
+      background: rgba(255,77,77,0.06);
+    }
+
+    .survey-card .card-link {
+      display: block;
+      font-size: 14px;
+      color: #fff;
+      margin-top: 10px;
+      word-break: break-all;
+    }
+
+    .survey-footer {
+      width: 80%;
+      max-width: 860px;
+      margin: 18px auto 0;
+      font-size: 14px;
+      font-weight: bold;
+      line-height: 1.8;
+      opacity: 0.95;
+    }
+
+    /* small screens */
+    @media (max-width: 700px) {
+      .survey-title { font-size: 34px; }
+      .survey-subtext, .survey-footer { font-size: 15px; width: 92%; }
+      .survey-card { width: 86%; padding: 20px; font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-logo">ESCAPE ABLAZE</div>
+
+    <ul class="nav-links">
+      <li><a href="homepage.html">HOME</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="showcase.html">SHOWCASE</a></li>
+      <li><a href="crew.html">OPERATIONS CREW</a></li>
+      <li><a href="survey.html" class="active">SURVEY</a></li>
+    </ul>
+  </nav>
+
+  <!-- SURVEY SECTION -->
+  <section class="survey-section">
+    <div class="survey-inner">
+      <div class="survey-title">WE APPRECIATE YOUR THOUGHTS!</div>
+
+      <div class="survey-subtext">
+        THANK YOU FOR EXPERIENCING ESCAPE ABLAZE. YOUR INSIGHTS MEAN A LOT TO US. WE’VE PREPARED A SURVEY FOR YOU TO ANSWER — FEEL FREE TO WRITE YOUR THOUGHTS AND SUGGESTIONS; YOUR RESPONSE WILL BE TRIVIAL TO OUR PROJECT!
+      </div>
+      <a
+        class="survey-card"
+        href="https://forms.gle/YyyV8HnZCvyBFUx27"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Open survey form">
+        <span style="display:block; font-size:22px;">CLICK TO OPEN SURVEY</span>
+        <span style="display:block; margin-top:6px; font-size:12px; opacity:0.92;"></span>
+
+        <span class="card-link">https://forms.gle/YyyV8HnZCvyBFUx27</span>
+      </a>
+
+      <div class="survey-footer">
+        YOU CAN ALSO SHARE YOUR FEEDBACK DIRECTLY THROUGH THE GAME'S MAIN MENU. TELL US WHAT YOU'D LIKE TO SEE NEXT OR ANY IDEAS THAT COULD HELP US IMPROVE — YOUR SUGGESTIONS MATTER!
+      </div>
+    </div>
+  </section>
+</body>
+</html>

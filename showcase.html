@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escape Ablaze - Showcase</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="nav-logo">ESCAPE ABLAZE</div>
+
+        <ul class="nav-links">
+           <li><a href="homepage.html">HOME</a></li>
+           <li><a href="about.html">ABOUT</a></li>
+           <li><a href="showcase.html" class="active">SHOWCASE</a></li>
+           <li><a href="crew.html">OPERATIONS CREW</a></li>
+           <li><a href="survey.html">SURVEY</a></li>
+         </ul>
+    </nav>
+
+    <!-- SHOWCASE SECTION -->
+    <section class="showcase-section">
+
+        <div class="showcase-grid">
+
+            <!-- CARD 1 -->
+            <div class="showcase-card">
+                <img src="assets/mainmenu.png" class="Main Menu"  onclick="openLightbox(this)">
+                <h3 class="card-title">MAIN MENU</h3>
+                <p class="card-desc">
+                    THE FIRST SCREEN THAT YOU WILL SEE, YOU MAY CHOOSE TO PLAY THE GAME, 
+                    ADJUST THE SETTINGS, EXIT THE GAME, OR SEND FEEDBACK TO THE DEVELOPERS.
+                </p>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="showcase-card">
+                <img src="assets/gasscenario.png" class="Gas Station Scenario"  onclick="openLightbox(this)">
+                <h3 class="card-title">GAS STATION SCENARIO</h3>
+                <p class="card-desc">
+                    YOU PLAY AS A WORKER AT A GAS STATION TENDING TO CUSTOMERS UNTIL 
+                    A NAUGHTY CUSTOMER LIGHTS A CIGARETTE, TRIGGERING A CAR FIRE.
+                </p>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="showcase-card">
+                <img src="assets/housescenario.png" class="house-img" onclick="openLightbox(this)">
+                <h3 class="card-title">HOUSE SCENARIO</h3>
+                <p class="card-desc">
+                    AS A HOMEOWNER RELAXING ON THE 2ND FLOOR, A FIRE BREAKS OUT IN THE KITCHEN. 
+                    YOU MUST ACT QUICKLY TO ESCAPE SAFELY.
+                </p>
+            </div>
+
+            <!-- CARD 4 -->
+            <div class="showcase-card">
+                <img src="assets/housescenario.png" class="house-img"  onclick="openLightbox(this)">
+                <h3 class="card-title">SCHOOL SCENARIO</h3>
+                <p class="card-desc">
+                    AS A STUDENT, YOU MUST MAKE QUICK DECISIONS TO ESCAPE SAFELY AFTER A FIRE 
+                    SUDDENLY STARTS INSIDE THE CLASSROOM.
+                </p>
+            </div>
+            
+            <div class="showcase-card">
+               <img src="assets/about.png" alt="About Page" onclick="openLightbox(this)">
+               <h3 class="card-title">ABOUT SCREEN</h3>
+               <p class="card-desc">
+                  THIS SCREEN PROVIDES THE MISSION, PURPOSE, AND OVERVIEW OF ESCAPE ABLAZE, EXPLAINING ITS GOALS IN PROMOTING FIRE SAFETY EDUCATION AND LISTING EMERGENCY HOTLINE NUMBERS FOR QUICK RESPONSE INCLUDING THE NATIONAL EMERGENCY HOTLINE 911, BUREAU OF FIRE PROTECTION (BFP) (02) 8426-0219, AND BFP PASIG CITY (02) 8643-0119.
+               </p>
+               </div>
+
+            <!-- CONTROLS PAGE -->
+           <div class="showcase-card">
+              <img src="assets/controls.png" alt="Controls Page" onclick="openLightbox(this)">
+              <h3 class="card-title">CONTROLS SCREEN</h3>
+              <p class="card-desc">
+                 AS A PLAYER, YOU MUST KNOW THE MOVEMENT AND INTERACTION KEYS TO PLAY ESCAPE ABLAZE PROPERLY, 
+                 INCLUDING HOW TO MOVE, INTERACT WITH OBJECTS, AND PAUSE THE GAME WHEN NECESSARY.
+              </p>
+            </div>  
+              <!-- LIGHTBOX OVERLAY -->
+            <div id="lightbox">
+             <span id="lightbox-close" onclick="closeLightbox()">&#10006;</span>
+             <img id="lightbox-img" src="" alt="Zoomed Image">
+            </div>
+        </div>
+
+    </section>
+
+   <script>
+    function openLightbox(img) {
+       const lightbox = document.getElementById('lightbox');
+       const lightboxImg = document.getElementById('lightbox-img');
+       lightboxImg.src = img.src;
+       lightbox.style.display = 'flex';
+       setTimeout(() => lightbox.classList.add('show'), 10); // zoom effect
+    }
+
+    function closeLightbox() {
+       const lightbox = document.getElementById('lightbox');
+       lightbox.classList.remove('show');
+       setTimeout(() => lightbox.style.display = 'none', 300);
+    }
+</script>
+
+</body>
+</html>
