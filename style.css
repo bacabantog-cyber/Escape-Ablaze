@@ -4,6 +4,7 @@
     font-weight: normal;
     font-style: normal;
 }
+
 * {
     margin: 0;
     padding: 0;
@@ -15,6 +16,8 @@ body {
     background: url("assets/firebg.jpeg") no-repeat center center/cover;
     color: white;
     background-attachment: fixed;
+    font-size: 14px; /* mobile first */
+    line-height: 1.5;
 }
 
 /* NAVBAR */
@@ -29,7 +32,6 @@ body {
     z-index: 10;
 }
 
-/* LEFT: Logo */
 .nav-logo {
     font-family: 'Luckiest Guy', cursive;
     font-size: 42px;
@@ -39,37 +41,33 @@ body {
 }
 
 .nav-links {
-    list-style: none;     /* removes bullets */
-    padding: 0;           /* removes extra spacing */
-    margin: 0;            /* removes extra spacing */
-    
+    list-style: none;
+    padding: 0;
+    margin: 0;
     flex: 1;
     display: flex;
     justify-content: center;
     gap: 35px;
 }
 
-/* Navigation Links */
 .nav-links li a {
     color: white;
     font-family: 'Poppins', sans-serif;
     text-decoration: none;
-    font-weight: 700; /* bold */
+    font-weight: 700;
     font-size: 16px;
     letter-spacing: 1.5px;
     transition: color 0.3s, transform 0.3s;
 }
 
-/* Hover effect */
 .nav-links li a:hover {
-    color: #ec4444; /* accent color */
-    transform: scale(1.1); /* subtle zoom effect */
+    color: #ec4444;
+    transform: scale(1.1);
 }
 
-/* Active link styling */
 .nav-links a.active {
-    color: #ff4d4d; /* dark red text */
-    font-weight: bold; /* makes the text bold */
+    color: #ff4d4d;
+    font-weight: bold;
 }
 
 /* HERO SECTION */
@@ -81,23 +79,24 @@ body {
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding-top: 80px; /* for navbar spacing */
+    padding-top: 80px;
 }
 
 .center-logo {
-    width: 250px;
-    margin-bottom: 10px; /* increased spacing from image */
+    width: 180px;
+    padding-top: 20px;
+    margin-bottom: 10px;
 }
 
 .hero-text {
-    font-size: 18px;
+    font-size: 15px;
     font-weight: bold;
-    line-height: 2; /* increased line spacing for readability */
+    line-height: 2;
     text-shadow: 2px 2px 5px black;
 }
 
 .hero-text p {
-    margin: 5px 0; /* spacing between paragraphs */
+    margin: 5px 0;
 }
 
 .red {
@@ -105,14 +104,15 @@ body {
 }
 
 .ready {
-    margin-top: 25px; /* slightly more space before CTA */
+    margin-top: 25px;
     font-size: 20px;
     color: #ff4d4d;
 }
 
 /* DOWNLOAD BUTTON */
 .download-btn {
-    margin-top: 25px;
+    margin-bottom: 25px;
+    margin-top: 15px;
     background: linear-gradient(to bottom, #ff6b4a, #cc2d00);
     padding: 15px 45px;
     font-size: 20px;
@@ -133,7 +133,7 @@ body {
 .about-section {
     width: 100%;
     min-height: 100vh;
-    padding-top: 120px; /* space for navbar */
+    padding-top: 120px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -141,14 +141,12 @@ body {
     text-align: center;
 }
 
-/* Red dashed divider (top & bottom) */
 .divider {
     width: 90%;
     border-top: 4px dashed #ff4d4d;
     margin: 25px 0;
 }
 
-/* Text Body */
 .about-content {
     width: 75%;
     font-size: 18px;
@@ -157,7 +155,10 @@ body {
     text-shadow: 2px 2px 5px black;
 }
 
-/* Red highlight for important phrases */
+.about-content p {
+    margin-bottom: 25px;
+}
+
 .highlight {
     color: #ff4d4d;
 }
@@ -165,15 +166,15 @@ body {
 /* SHOWCASE SECTION */
 .showcase-section {
     width: 100%;
-    padding-top: 140px; /* spacing below navbar */
+    padding-top: 140px;
     padding-bottom: 70px;
 }
 
 .showcase-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 70px;
-    width: 80%;
+    grid-template-columns: 1fr; /* mobile first single column */
+    gap: 30px;
+    width: 90%;
     margin: auto;
 }
 
@@ -184,7 +185,8 @@ body {
 }
 
 .showcase-card img {
-    width: 370px;
+    width: 100%;
+    height: auto;
     border-radius: 5px;
     box-shadow: 0 5px 20px rgba(0,0,0,0.6);
 }
@@ -205,12 +207,12 @@ body {
 }
 
 .house-img {
-    width: 55%;              /* Resize the image */
-    max-width: 500px;        /* limit para hindi lumaki sobra */
+    width: 100%;
+    max-width: 500px;
     display: block;
-    margin: 10px auto 20px;  /* add spacing + center */
-    border-radius: 8px;      /* optional, looks nicer */
-    box-shadow: 0 5px 20px rgba(0,0,0,0.5); /* optional, polished look */
+    margin: 10px auto 20px;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.5);
 }
 
 .section-container {
@@ -218,9 +220,10 @@ body {
     padding-bottom: 50px;
 }
 
+/* LIGHTBOX */
 #lightbox { 
     position: fixed; 
-    display: none; /* hidden initially */ 
+    display: none; 
     top: 0; 
     left: 0; 
     width: 100%;
@@ -242,7 +245,7 @@ body {
 
 #lightbox.show img { 
     transform: scale(1); 
-} /* Close button */ 
+}
 
 #lightbox-close { 
     position: absolute; 
@@ -257,12 +260,12 @@ body {
 
 #lightbox-close:hover { 
     color: #ff4d4d;
- }
+}
 
-
+/* CREW HERO */
 .crew-hero {
     min-height: 100vh;
-    padding-top: 120px; /* leaves room for fixed navbar */
+    padding-top: 120px;
     padding-bottom: 80px;
     width: 100%;
     display: flex;
@@ -274,7 +277,6 @@ body {
     text-shadow: 2px 2px 6px rgba(0,0,0,0.9);
 }
 
-/* Title */
 .crew-title {
     font-family: 'Luckiest Guy', cursive;
     font-size: 48px;
@@ -282,11 +284,10 @@ body {
     letter-spacing: 3px;
 }
 
-/* Grid of circular portraits */
 .crew-grid {
     display: grid;
-    grid-template-columns: repeat(6, 1fr); /* 6 columns to match the image */
-    gap: 28px;
+    grid-template-columns: repeat(2, 1fr); /* mobile first 2 cols */
+    gap: 20px;
     width: 90%;
     max-width: 1200px;
     margin: 0 auto 36px;
@@ -294,28 +295,25 @@ body {
     justify-items: center;
 }
 
-/* Single crew member card */
 .crew-member {
-    width: 160px; /* influences avatar size and text wrapping */
+    width: 140px;
     text-align: center;
 }
 
-/* Avatar circle wrapper (outer border like the image) */
 .avatar-wrap {
-    width: 160px;
-    height: 160px;
+    width: 140px;
+    height: 140px;
     border-radius: 50%;
-    padding: 8px; /* red ring thickness */
-    background: radial-gradient(circle at center, rgba(255,255,255,0.95), rgba(255,255,255,0.9)); /* inner circle highlight */
+    padding: 8px;
+    background: radial-gradient(circle at center, rgba(255,255,255,0.95), rgba(255,255,255,0.9));
     box-shadow: 0 8px 20px rgba(0,0,0,0.7);
-    border: 6px solid rgba(204,45,0,0.9); /* deep red outer ring */
+    border: 6px solid rgba(204,45,0,0.9);
     display: flex;
     align-items: center;
     justify-content: center;
     overflow: hidden;
 }
 
-/* actual image inside avatar: cover and circular */
 .avatar-wrap img {
     width: 100%;
     height: 100%;
@@ -326,12 +324,10 @@ body {
     transition: transform 0.25s ease;
 }
 
-/* hover pop effect */
 .avatar-wrap:hover img {
     transform: scale(1.05);
 }
 
-/* name and role text */
 .crew-name {
     margin-top: 12px;
     font-family: 'Anton', sans-serif;
@@ -348,9 +344,8 @@ body {
     text-transform: uppercase;
 }
 
-/* description paragraph below grid */
 .crew-desc {
-    width: 80%;
+    width: 90%;
     max-width: 900px;
     margin: 22px auto 20px;
     font-weight: bold;
@@ -359,88 +354,17 @@ body {
     text-shadow: 1px 1px 4px rgba(0,0,0,0.9);
 }
 
-/* dashed divider matching homepage look */
 .divider {
     width: 90%;
     border-top: 4px dashed #ff4d4d;
-    margin: 18px auto;
+    margin: 28px 0;
 }
 
-/* contact row */
-.crew-contact {
-    width: 90%;
-    max-width: 1100px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-top: 10px;
-    padding: 8px 10px;
-    font-size: 13px;
-    color: #fff;
-    opacity: 0.95;
+.about-section .divider:last-of-type {
+    margin-top: 0; 
 }
 
-/* smaller screens: stack layout */
-@media (max-width: 1100px) {
-    .crew-grid {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 26px;
-    }
-
-    .crew-member { width: 140px; }
-    .avatar-wrap { width: 140px; height: 140px; }
-}
-
-@media (max-width: 700px) {
-    .crew-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 20px;
-    }
-
-    .crew-title { font-size: 36px; }
-    .crew-desc { font-size: 15px; }
-    .crew-contact { flex-direction: column; gap: 8px; align-items: flex-start; }
-}
-
-.crew-contact-block {
-    width: 90%;
-    max-width: 600px;
-    margin: 30px auto 0;
-    padding: 25px 20px;
-    background: rgba(0,0,0,0.35);
-    border: 2px dashed #ff4d4d;
-    border-radius: 12px;
-}
-
-.crew-contact-block .leader-name {
-    margin-bottom: 10px;
-}
-
-/* Email + FB lines */
-.crew-contact-block .leader-email,
-.crew-contact-block .leader-fb {
-    font-size: 14px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 8px;
-}
-
-.crew-contact-block .reach-title {
-    margin-top: 15px;
-    margin-bottom: 5px;
-    font-size: 16px;
-    letter-spacing: 1px;
-}
-
-/* Icons */
-.crew-contact-block .icon {
-    width: 20px;
-    height: 15px;
-    filter: brightness(100%);
-}
-
-/* CLEAN + PROFESSIONAL CONTACT CARD */
+/* CONTACT CARD */
 .crew-contact-block {
     width: 90%;
     max-width: 600px;
@@ -455,7 +379,6 @@ body {
     line-height: 1.9;
 }
 
-/* Leader name */
 .crew-contact-block .leader-name {
     color: #ff4d4d;
     font-size: 16px;
@@ -463,39 +386,58 @@ body {
     font-weight: bold;
 }
 
-/* "REACH OUT:" label */
 .crew-contact-block .reach-title {
     font-size: 17px;
     margin-top: 12px;
-    margin-bottom: 10px;
+    margin-bottom: 15px;
     letter-spacing: 1px;
 }
 
-/* Email + FB rows */
 .crew-contact-block .leader-email,
 .crew-contact-block .leader-fb {
     font-size: 15px;
     display: flex;
-    justify-content: flex-start; /* cleaner than centered */
+    justify-content: center;
     align-items: center;
     gap: 10px;
     margin: 6px 0;
+    flex-direction: column; /* mobile stack */
 }
 
-/* Icons */
-.crew-contact-block .icon {
-    width: 20px;
-    height: 20px;
-    object-fit: contain;
+/* MEDIA QUERIES FOR RESPONSIVENESS */
+@media (min-width: 600px) {
+    .showcase-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .crew-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 26px;
+    }
+    .avatar-wrap { width: 140px; height: 140px; }
 }
 
-/* Optional bottom dashed line for final styling */
-.crew-contact-block::after {
-    content: "";
-    display: block;
-    width: 60%;
-    margin: 18px auto 0;
-    border-top: 2px dashed #ff4d4d;
-    opacity: 0.6;
+@media (min-width: 700px) {
+    .hero-text { font-size: 15px; }
+    .crew-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .crew-title { font-size: 36px; }
+    .crew-desc { font-size: 15px; }
+    .crew-contact { flex-direction: row; justify-content: space-between; align-items: center; }
 }
 
+@media (min-width: 1100px) {
+    .showcase-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .crew-grid {
+        grid-template-columns: repeat(6, 1fr);
+    }
+    .avatar-wrap { width: 160px; height: 160px; }
+}
+
+@media (max-width: 600px) {
+  .hero-title { font-size: 32px; line-height: 1.1; }
+  .hero-subtitle { font-size: 16px; }
+  .download-btn { width: 80%; max-width: 300px; padding: 12px 30px; font-size: 16px; }
+}
